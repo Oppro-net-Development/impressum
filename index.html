@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impressum – oppro-network.de / managerx-bot.de</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          primary: '#6366f1',
+          accent: '#a855f7',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background:#0a0c10; }
+  .glass-strong {
+    background: rgba(17,19,24,0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { background: #0a0c10; }
+  ::-webkit-scrollbar-thumb { background: #23262e; border-radius: 999px; }
+  .form-input {
+    background: #0e1015;
+    border: 1px solid rgba(255,255,255,0.08);
+    color: #e2e8f0;
+  }
+  .form-input:focus {
+    outline: none;
+    border-color: rgba(99,102,241,0.6);
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+  }
+</style>
+</head>
+<body class="min-h-screen bg-[#0a0c10] text-slate-300 font-sans">
+
+<div class="min-h-screen flex flex-col">
+  <main class="flex-grow container mx-auto px-4 pt-16 pb-24 flex flex-col lg:flex-row gap-12 relative max-w-7xl">
+
+    <!-- Sidebar -->
+    <aside class="lg:w-80 shrink-0">
+      <div class="lg:sticky lg:top-10 space-y-6">
+        <div>
+          <h3 class="text-[10px] font-black uppercase tracking-[0.3em] text-slate-500 mb-6 px-4">Inhalt</h3>
+          <nav id="nav-sections" class="space-y-1">
+            <!-- filled by JS -->
+          </nav>
+        </div>
+
+        <div class="p-6 rounded-[2rem] bg-primary/[0.03] border border-primary/20 space-y-3">
+          <svg class="w-7 h-7 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12l1.8 1.8L14.5 10"/></svg>
+          <h4 class="text-white font-bold text-sm">Gesetzlich geregelt</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">Angaben gemäß § 5 DDG. Privates Projekt – nicht gewerblich.</p>
+          <div class="flex items-center gap-2 pt-1">
+            <svg class="w-3 h-3 text-slate-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 7v5l3 2"/></svg>
+            <span class="text-[10px] uppercase font-black tracking-widest text-slate-600">Stand: <span id="last-update"></span></span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Content -->
+    <div class="flex-grow max-w-3xl">
+      <header class="mb-16">
+        <div class="flex items-center gap-4 text-primary mb-6">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 8h.01M11 12h1v4h1"/></svg>
+          <span class="text-xs font-black uppercase tracking-[0.4em]">Legal Disclosure · § 5 DDG</span>
+        </div>
+        <h1 class="text-5xl md:text-7xl font-black tracking-tighter text-white uppercase italic leading-[0.9] mb-6">
+          Impres<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">sum</span>
+        </h1>
+        <p class="text-xl text-slate-400 font-medium max-w-2xl leading-relaxed">
+          Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz) für die nachfolgend genannten Angebote.
+        </p>
+
+        <div class="mt-8 flex items-start gap-4 p-5 rounded-2xl bg-amber-500/5 border border-amber-500/20">
+          <svg class="w-5 h-5 text-amber-500 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a1 1 0 00.86 1.5h18.64a1 1 0 00.86-1.5L13.71 3.86a1 1 0 00-1.72 0z"/></svg>
+          <div>
+            <p class="text-sm font-bold text-amber-400 mb-1">Hinweis zur Impressumspflicht</p>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Dieses Impressum gilt für alle unter <span class="font-bold text-white">oppro-network.de</span>,
+              <span class="font-bold text-white">managerx-bot.de</span> und <span class="font-bold text-white">leipzig-roleplay.de</span> sowie deren jeweiligen Subdomains betriebenen
+              Dienste, für die zugehörigen Discord-Bots und Server sowie für weitere von uns betriebene
+              Online-Angebote, sofern dort auf dieses Impressum verwiesen wird.
+            </p>
+          </div>
+        </div>
+      </header>
+
+      <article class="space-y-16">
+
+        <!-- Geltungsbereich -->
+        <section id="geltungsbereich" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Geltungsbereich</h2>
+          </div>
+          <div class="text-lg leading-relaxed text-slate-400 font-medium space-y-4">
+            <p>Dieses Impressum gilt für folgende Domains, deren Subdomains sowie damit verbundene Angebote:</p>
+            <div class="p-6 rounded-3xl bg-[#111318] border border-white/5 space-y-3">
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-primary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+                <span class="font-bold text-white">oppro-network.de</span>
+                <span class="text-slate-500 text-sm">(inkl. aller Subdomains, z. B. *.oppro-network.de)</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-primary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+                <span class="font-bold text-white">managerx-bot.de</span>
+                <span class="text-slate-500 text-sm">(inkl. aller Subdomains, z. B. *.managerx-bot.de)</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-primary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+                <span class="font-bold text-white">leipzig-roleplay.de</span>
+                <span class="text-slate-500 text-sm">(inkl. aller Subdomains, z. B. *.managerx-bot.de)</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-4 h-4 text-primary shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                <span class="font-bold text-white">weitere Angebote</span>
+                <span class="text-slate-500 text-sm">– u. a. zugehörige Discord-Server/-Bots, Social-Media-Profile und sonstige von uns betriebene Webseiten, sofern dort auf dieses Impressum verwiesen wird</span>
+              </div>
+            </div>
+            <p class="text-sm text-slate-500 italic">
+              Für Angebote Dritter, die lediglich verlinkt sind, gilt dieses Impressum nicht (siehe „Haftung für Links").
+            </p>
+          </div>
+        </section>
+
+        <!-- Verantwortlich -->
+        <section id="verantwortlich" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path stroke-linecap="round" d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Verantwortlich</h2>
+          </div>
+          <div class="p-8 rounded-3xl bg-[#111318] border border-white/5">
+            <p class="text-2xl font-black text-white tracking-tight uppercase italic">Lenny Steiger</p>
+            <p class="text-sm text-slate-500 mt-2 font-bold uppercase tracking-widest">Projektbetreiber</p>
+            <p class="text-sm text-slate-500 mt-1">OPPRO.NET Network</p>
+          </div>
+        </section>
+
+        <!-- Anschrift -->
+        <section id="anschrift" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.5 7-11.5A7 7 0 105 9.5C5 14.5 12 21 12 21z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Anschrift</h2>
+          </div>
+          <div class="p-8 rounded-3xl bg-[#111318] border border-white/5 space-y-1 font-bold text-white">
+            <p>Lenny Steiger</p>
+            <p>Eulauer Str. 24</p>
+            <p>04523 Pegau</p>
+            <p class="text-slate-500 font-medium">Deutschland</p>
+          </div>
+        </section>
+
+        <!-- Kontakt -->
+        <section id="kontakt" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path stroke-linecap="round" d="M3 7l9 6 9-6"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Kontakt</h2>
+          </div>
+          <div class="grid gap-4">
+            <div class="p-6 rounded-3xl bg-[#111318] border border-white/5">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Allgemeiner Kontakt</p>
+              <a href="mailto:contact@oppro-network.de" class="text-lg font-black text-white hover:text-primary transition-all">contact@oppro-network.de</a>
+            </div>
+            <div class="p-6 rounded-3xl bg-[#111318] border border-white/5">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Rechtliche Anfragen</p>
+              <a href="mailto:legal@oppro-network.de" class="text-lg font-black text-white hover:text-primary transition-all">legal@oppro-network.de</a>
+              <p class="text-xs text-slate-600 mt-2 italic">Für DSGVO-Anfragen, Löschanträge und rechtliche Belange.</p>
+            </div>
+            <div class="p-6 rounded-3xl bg-[#111318] border border-white/5">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Discord</p>
+              <a href="https://discord.gg/Qxh7qtHmWR" target="_blank" rel="noopener noreferrer" class="text-lg font-black text-white hover:text-primary transition-all">discord.gg/Qxh7qtHmWR</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kontaktformular -->
+        <section id="kontaktformular" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11 12l-4 1 1-4 8.586-8.586z"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Kontaktformular</h2>
+          </div>
+
+          <div class="p-8 rounded-3xl bg-[#111318] border border-white/5">
+            <p class="text-sm text-slate-500 mb-6 leading-relaxed">
+              Alternativ könnt ihr uns auch direkt über das folgende Formular erreichen. Eure Nachricht wird
+              per E-Mail an uns weitergeleitet.
+            </p>
+
+            <form
+              id="contact-form"
+              action="https://formspree.io/f/mppzdazz"
+              method="POST"
+              class="space-y-5"
+            >
+              <div>
+                <label for="name" class="block text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  class="form-input w-full rounded-xl px-4 py-3 text-sm font-medium"
+                  placeholder="Dein Name"
+                >
+              </div>
+
+              <div>
+                <label for="email" class="block text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">E-Mail</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="_replyto"
+                  required
+                  class="form-input w-full rounded-xl px-4 py-3 text-sm font-medium"
+                  placeholder="deine@email.de"
+                >
+              </div>
+
+              <div>
+                <label for="subject" class="block text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Betreff</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="_subject"
+                  class="form-input w-full rounded-xl px-4 py-3 text-sm font-medium"
+                  placeholder="Worum geht es?"
+                >
+              </div>
+
+              <div>
+                <label for="message" class="block text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2">Nachricht</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  class="form-input w-full rounded-xl px-4 py-3 text-sm font-medium resize-none"
+                  placeholder="Deine Nachricht an uns..."
+                ></textarea>
+              </div>
+
+              <!-- Honeypot-Feld gegen Spam-Bots -->
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+              <div class="flex items-start gap-3 pt-2">
+                <input
+                  type="checkbox"
+                  id="privacy"
+                  required
+                  class="mt-1 accent-primary w-4 h-4 shrink-0"
+                >
+                <label for="privacy" class="text-xs text-slate-500 leading-relaxed">
+                  Ich habe die Hinweise zur Datenverarbeitung im Rahmen dieses Kontaktformulars zur Kenntnis
+                  genommen. Meine Angaben werden ausschließlich zur Bearbeitung meiner Anfrage genutzt.
+                </label>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-4 rounded-xl bg-primary hover:bg-primary/90 text-white font-black uppercase tracking-widest text-sm transition-all flex items-center justify-center gap-2"
+              >
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
+                Nachricht senden
+              </button>
+
+              <p id="form-status" class="text-sm text-center font-bold hidden"></p>
+            </form>
+
+            <p class="mt-6 text-xs text-slate-600 italic">
+              Das Formular wird über den Dienst <strong class="text-slate-400">Formspree</strong> verarbeitet.
+              Beim Absenden werden die eingegebenen Daten (Name, E-Mail-Adresse, Nachricht sowie technisch
+              bedingt die IP-Adresse) an Formspree, Inc. übermittelt und von dort per E-Mail an uns
+              weitergeleitet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. f DSGVO. Weitere Informationen:
+              <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Formspree-Datenschutzerklärung</a>.
+            </p>
+          </div>
+        </section>
+
+        <!-- Projektart -->
+        <section id="rechtliches" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6M9 8h6M6 3h12a1 1 0 011 1v16a1 1 0 01-1 1H6a1 1 0 01-1-1V4a1 1 0 011-1z"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Projektart & Rechtliche Angaben</h2>
+          </div>
+          <div class="space-y-4 text-base text-slate-400 font-medium">
+            <div class="p-6 rounded-2xl bg-[#111318] border border-white/5 space-y-3">
+              <div class="flex justify-between items-center">
+                <span class="text-xs font-black uppercase tracking-widest text-slate-500">Projektart</span>
+                <span class="text-sm font-bold text-white">Privates Open-Source-Projekt</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-xs font-black uppercase tracking-widest text-slate-500">Kommerziell</span>
+                <span class="text-sm font-bold text-green-400">Nein</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-xs font-black uppercase tracking-widest text-slate-500">Umsatzsteuer-ID</span>
+                <span class="text-sm font-medium text-slate-400">Nicht vorhanden (kein Gewerbe)</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-xs font-black uppercase tracking-widest text-slate-500">Handelsregisternummer</span>
+                <span class="text-sm font-medium text-slate-400">Nicht vorhanden (kein Gewerbe)</span>
+              </div>
+            </div>
+            <p class="text-sm text-slate-500 italic">
+              Die genannten Angebote werden ohne kommerzielle Absicht betrieben. Es handelt sich um ein privates
+              Gemeinschaftsprojekt. Eine Gewerberegistrierung ist daher nicht erforderlich.
+            </p>
+          </div>
+        </section>
+
+        <!-- Haftung für Inhalte -->
+        <section id="haftung-inhalte" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M12 8h.01M11 12h1v4h1"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Haftung für Inhalte</h2>
+          </div>
+          <div class="text-lg leading-relaxed text-slate-400 font-medium">
+            <p>
+              Als Diensteanbieter sind wir gemäß § 7 Abs. 1 DDG für eigene Inhalte auf den genannten Seiten und Angeboten
+              nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 DDG sind wir als Diensteanbieter jedoch
+              nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach
+              Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+            </p>
+            <p class="mt-4">
+              Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen
+              bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis
+              einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden
+              wir diese Inhalte umgehend entfernen.
+            </p>
+          </div>
+        </section>
+
+        <!-- Haftung für Links -->
+        <section id="haftung-links" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10 14L21 3m-7 0h7v7M14 5H7a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-7"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Haftung für Links</h2>
+          </div>
+          <div class="text-lg leading-relaxed text-slate-400 font-medium">
+            <p>
+              Unsere Angebote enthalten Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben.
+              Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der
+              verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
+            </p>
+            <p class="mt-4">
+              Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft.
+              Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche
+              Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht
+              zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+            </p>
+          </div>
+        </section>
+
+        <!-- Urheberrecht -->
+        <section id="urheberrecht" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M5 7l-3 8a4 4 0 008 0l-3-8m14 0l-3 8a4 4 0 008 0l-3-8M5 7h6m2 0h6"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Urheberrecht</h2>
+          </div>
+          <div class="text-lg leading-relaxed text-slate-400 font-medium">
+            <p>
+              Die durch die Betreiber erstellten Inhalte und Werke auf den genannten Seiten unterliegen dem deutschen
+              Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der
+              Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
+            </p>
+            <p class="mt-4">
+              Der Quellcode ist unter der <strong class="text-white">GNU General Public License v3.0 (GPL-3.0)</strong>
+              lizenziert und frei auf GitHub verfügbar unter
+              <a href="https://github.com/Oppro-net-Development" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-bold">github.com/Oppro-net-Development</a>
+              und
+              <a href="https://github.com/ManagerX-Development" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline font-bold">github.com/ManagerX-Development</a>.
+              Soweit die Inhalte auf diesen Seiten nicht vom Betreiber erstellt wurden, werden die
+              Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet.
+            </p>
+          </div>
+        </section>
+
+        <!-- Hosting -->
+        <section id="hosting" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Hosting & Datenspeicherung</h2>
+          </div>
+          <div class="p-8 rounded-3xl bg-[#111318] border border-white/5 space-y-4">
+            <div class="flex items-center gap-3">
+              <svg class="w-5 h-5 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path stroke-linecap="round" d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+              <h5 class="font-bold text-white">Server-Infrastruktur</h5>
+            </div>
+            <p class="text-sm leading-relaxed text-slate-400">
+              Die Webseiten werden über <strong class="text-white">GitHub Pages</strong> (GitHub, Inc., 88 Colin P. Kelly Jr. Street,
+              San Francisco, CA 94107, USA) bereitgestellt. Die Bots und weitere Dienste laufen auf Servern von
+              <strong class="text-white"> DeinServerHost</strong> (Christian Ralph Hennig, Grubenstr. 21, 66265 Heusweiler, Deutschland).
+            </p>
+            <div class="pt-2 border-t border-white/5">
+              <p class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-1">Standort</p>
+              <p class="text-sm font-bold text-white">USA (GitHub Pages) / Heusweiler, Deutschland (DeinServerHost)</p>
+            </div>
+            <p class="text-xs text-slate-500 italic">
+              Durch den Besuch unserer Websites werden automatisch Verbindungsdaten (z. B. IP-Adresse) in
+              Server-Logfiles gespeichert. Diese Daten werden nicht mit anderen Datenquellen zusammengeführt und
+              nach spätestens 90 Tagen gelöscht. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse
+              am sicheren Betrieb).
+            </p>
+          </div>
+        </section>
+
+        <!-- Streitbeilegung -->
+        <section id="streitbeilegung" class="scroll-mt-10 group">
+          <div class="flex items-center gap-4 mb-8">
+            <div class="w-8 h-8 rounded-xl bg-primary/10 border border-primary/20 flex items-center justify-center shrink-0">
+              <svg class="w-4 h-4 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M14 10l6-6M8 6H4a1 1 0 00-1 1v13a1 1 0 001 1h13a1 1 0 001-1v-4M14 3h7v7"/></svg>
+            </div>
+            <h2 class="text-2xl font-black text-white uppercase italic tracking-tight">Online-Streitbeilegung & Verbraucherstreitbeilegung</h2>
+          </div>
+          <div class="text-lg leading-relaxed text-slate-400 font-medium">
+            <p class="text-sm">
+              Die Europäische Plattform zur Online-Streitbeilegung wurde zum 20.07.2025 eingestellt. Ein entsprechender alter EU-Link wird daher nicht mehr verwendet.
+            </p>
+            <div class="mt-6 p-6 rounded-2xl bg-[#111318] border border-amber-500/20">
+              <p class="text-sm font-bold text-amber-400 mb-2 flex items-center gap-2">
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a1 1 0 00.86 1.5h18.64a1 1 0 00.86-1.5L13.71 3.86a1 1 0 00-1.72 0z"/></svg>
+                Hinweis gemäß § 36 VSBG
+              </p>
+              <p class="text-sm text-slate-400 leading-relaxed">
+                Wir sind weder bereit noch verpflichtet, an Streitbeilegungsverfahren vor einer
+                Verbraucherschlichtungsstelle teilzunehmen. Da es sich um nicht-kommerzielle Projekte handelt,
+                besteht gemäß § 36 Abs. 1 Nr. 1 VSBG keine Verpflichtung zur Teilnahme.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer CTA -->
+        <div class="p-10 rounded-[3rem] glass-strong border border-primary/20 text-center relative overflow-hidden">
+          <div class="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-[1px] bg-gradient-to-r from-transparent via-primary/50 to-transparent"></div>
+          <div class="relative z-10">
+            <svg class="w-12 h-12 text-primary mx-auto mb-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path stroke-linecap="round" d="M3 7l9 6 9-6"/></svg>
+            <h4 class="text-3xl font-black text-white uppercase italic tracking-tighter mb-3">Fragen?</h4>
+            <a href="mailto:contact@oppro-network.de" class="text-xl text-slate-400 hover:text-white transition-colors font-bold">contact@oppro-network.de</a>
+            <p class="mt-8 text-[10px] uppercase font-black tracking-[0.5em] text-slate-600">
+              Stand: <span id="last-update-2"></span> · OPPRO.NET Network
+            </p>
+          </div>
+        </div>
+
+      </article>
+    </div>
+  </main>
+</div>
+
+<script>
+  const SECTIONS = [
+    { id: "geltungsbereich", title: "Geltungsbereich" },
+    { id: "verantwortlich", title: "Verantwortlich" },
+    { id: "anschrift", title: "Anschrift" },
+    { id: "kontakt", title: "Kontakt" },
+    { id: "kontaktformular", title: "Kontaktformular" },
+    { id: "rechtliches", title: "Projektart" },
+    { id: "haftung-inhalte", title: "Haftung für Inhalte" },
+    { id: "haftung-links", title: "Haftung für Links" },
+    { id: "urheberrecht", title: "Urheberrecht" },
+    { id: "hosting", title: "Hosting" },
+    { id: "streitbeilegung", title: "Streitbeilegung" },
+  ];
+
+  const nav = document.getElementById("nav-sections");
+  SECTIONS.forEach(s => {
+    const btn = document.createElement("button");
+    btn.dataset.target = s.id;
+    btn.className = "nav-btn w-full text-left flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-300 text-sm font-semibold border border-transparent text-slate-400 hover:text-slate-200 hover:bg-white/5";
+    btn.textContent = s.title;
+    btn.addEventListener("click", () => {
+      document.getElementById(s.id).scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+    nav.appendChild(btn);
+  });
+
+  const navButtons = Array.from(document.querySelectorAll(".nav-btn"));
+  function setActive(id) {
+    navButtons.forEach(b => {
+      if (b.dataset.target === id) {
+        b.classList.add("bg-primary/10", "text-primary", "border-primary/20");
+        b.classList.remove("text-slate-400", "border-transparent");
+      } else {
+        b.classList.remove("bg-primary/10", "text-primary", "border-primary/20");
+        b.classList.add("text-slate-400", "border-transparent");
+      }
+    });
+  }
+
+  function onScroll() {
+    const scrollPos = window.scrollY + 160;
+    let current = SECTIONS[0].id;
+    for (const s of SECTIONS) {
+      const el = document.getElementById(s.id);
+      if (el && scrollPos >= el.offsetTop) current = s.id;
+    }
+    setActive(current);
+  }
+  window.addEventListener("scroll", onScroll);
+  onScroll();
+
+  const stand = new Date().toLocaleDateString("de-DE", { year: "numeric", month: "long" });
+  document.getElementById("last-update").textContent = stand;
+  document.getElementById("last-update-2").textContent = stand;
+
+  // Kontaktformular per Fetch an Formspree senden (ohne Seiten-Reload)
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("form-status");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    const submitBtn = form.querySelector("button[type=submit]");
+    submitBtn.disabled = true;
+    submitBtn.classList.add("opacity-60", "cursor-not-allowed");
+
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: data,
+        headers: { "Accept": "application/json" }
+      });
+
+      status.classList.remove("hidden", "text-red-400", "text-green-400");
+      if (response.ok) {
+        status.textContent = "Danke! Deine Nachricht wurde erfolgreich gesendet.";
+        status.classList.add("text-green-400");
+        form.reset();
+      } else {
+        status.textContent = "Etwas ist schiefgelaufen. Bitte versuche es erneut oder schreib uns direkt per E-Mail.";
+        status.classList.add("text-red-400");
+      }
+    } catch (err) {
+      status.classList.remove("hidden");
+      status.textContent = "Verbindungsfehler. Bitte versuche es erneut oder schreib uns direkt per E-Mail.";
+      status.classList.add("text-red-400");
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.classList.remove("opacity-60", "cursor-not-allowed");
+    }
+  });
+</script>
+
+</body>
+</html>
